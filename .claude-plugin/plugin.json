@@ -1,0 +1,10 @@
+{
+  "name": "repl",
+  "description": "Write the REPL Works project documents and run their tasks.",
+  "author": {
+    "name": "Samgu Lee"
+  },
+  "homepage": "https://www.repl.net/skills/",
+  "repository": "https://github.com/replworks/repl-skills",
+  "license": "MIT"
+}

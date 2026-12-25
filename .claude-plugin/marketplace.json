@@ -1,0 +1,15 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "repl-skills",
+  "owner": {
+    "name": "Samgu Lee"
+  },
+  "description": "Agent Skills for REPL Works projects.",
+  "plugins": [
+    {
+      "name": "repl",
+      "source": "./",
+      "description": "Write the REPL Works project documents and run their tasks."
+    }
+  ]
+}
